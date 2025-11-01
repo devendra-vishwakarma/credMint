@@ -1,0 +1,163 @@
+{
+  "users": [
+    {
+      "UserId": 1,
+      "name": "Rohan",
+      "email": "rohan1@example.com",
+      "password": "123456",
+      "walletBalance": 1500
+    },
+    {
+      "UserId": 2,
+      "name": "rohan",
+      "email": "rohan2@example.com",
+      "password": "123456",
+      "walletBalance": 2000
+    },
+    {
+      "UserId": 3,
+      "name": "rohan",
+      "email": "rohan3@example.com",
+      "password": "123456",
+      "walletBalance": 2000
+    },
+    {
+      "UserId": 4,
+      "name": "rohan",
+      "email": "rohan4@example.com",
+      "password": "123456",
+      "walletBalance": 2000
+    },
+    {
+      "UserId": 5,
+      "name": "rohan",
+      "email": "rohan5@example.com",
+      "password": "123456",
+      "walletBalance": 1500
+    },
+    {
+      "UserId": 6,
+      "name": "rohan",
+      "email": "rohan6@example.com",
+      "password": "123456",
+      "walletBalance": 2000
+    },
+    {
+      "UserId": 7,
+      "name": "roshu",
+      "email": "roshu7@example.com",
+      "password": "123456",
+      "walletBalance": 2000
+    }
+  ],
+  "Bus": [
+    {
+      "busId": "BUS123",
+      "from": "Delhi",
+      "to": "Indore",
+      "fare": "500",
+      "name": "Express Line1"
+    },
+    {
+      "busId": "BUS1234",
+      "from": "pune",
+      "to": "Indore",
+      "fare": "500",
+      "name": "Express Line2"
+    },
+    {
+      "busId": "BUS1235",
+      "from": "kolata",
+      "to": "Indore",
+      "fare": "500",
+      "name": "Express Line3"
+    },
+    {
+      "busId": "BUS1236",
+      "from": "haridwar",
+      "to": "Indore",
+      "fare": "500",
+      "name": "Express Line4"
+    },
+    {
+      "busId": "BUS1237",
+      "from": "Rishikesh",
+      "to": "Indore",
+      "fare": "500",
+      "name": "Express Line5"
+    },
+    {
+      "busId": "BUS1238",
+      "from": "Delhi",
+      "to": "mumbai",
+      "fare": "500",
+      "name": "Express Line6"
+    }
+  ],
+  "Bookings": [
+    {
+      "UserId": 1,
+      "bookingId": "",
+      "busId": "BUS123",
+      "amount": "500",
+      "status": "Success",
+      "createdAt": "2023-10-01T10:00:00Z"
+    },
+    {
+      "UserId": 1,
+      "bookingId": "bk-1761991159933",
+      "busId": "BUS123",
+      "amount": 500,
+      "status": "Success",
+      "createdAt": "2025-11-01T09:59:19.934Z"
+    },
+    {
+      "UserId": 7,
+      "bookingId": "bk-1761996584785",
+      "busId": "BUS1238",
+      "amount": 500,
+      "status": "Success",
+      "createdAt": "2025-11-01T11:29:44.786Z"
+    },
+    {
+      "UserId": 7,
+      "bookingId": "bk-1761996655338",
+      "busId": "BUS1237",
+      "amount": 500,
+      "status": "Success",
+      "createdAt": "2025-11-01T11:30:55.338Z"
+    },
+    {
+      "UserId": 7,
+      "bookingId": "bk-1761997544514",
+      "busId": "BUS1235",
+      "amount": 500,
+      "status": "Success",
+      "createdAt": "2025-11-01T11:45:44.514Z"
+    },
+    {
+      "UserId": 7,
+      "bookingId": "bk-1761997613536",
+      "busId": "BUS1234",
+      "amount": 500,
+      "status": "Success",
+      "createdAt": "2025-11-01T11:46:53.536Z"
+    },
+    {
+      "UserId": 7,
+      "bookingId": "bk-1761998170435",
+      "busId": "BUS123",
+      "amount": 500,
+      "status": "Success",
+      "createdAt": "2025-11-01T11:56:10.435Z"
+    },
+    {
+      "UserId": 5,
+      "bookingId": "bk-1761998366158",
+      "busId": "BUS123",
+      "amount": 500,
+      "status": "Success",
+      "createdAt": "2025-11-01T11:59:26.158Z"
+    }
+  ]
+}
